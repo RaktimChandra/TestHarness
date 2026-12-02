@@ -78,7 +78,7 @@
              (Tomcat 10.1.58 was skipped). -->
         <jackson-floor.version>2.21.7</jackson-floor.version>
         <netty-floor.version>4.1.137.Final</netty-floor.version>
-        <opentelemetry-floor.version>1.62.0</opentelemetry-floor.version>
+        <opentelemetry-floor.version>1.67.0</opentelemetry-floor.version>
         <httpclient5-floor.version>5.6.3</httpclient5-floor.version>
         <commons-lang3-floor.version>3.18.0</commons-lang3-floor.version>
         <commons-compress-floor.version>1.26.0</commons-compress-floor.version>
@@ -87,6 +87,9 @@
         <tomcat-floor.version>10.1.61</tomcat-floor.version>
         <freemarker-floor.version>2.3.35</freemarker-floor.version>
         <postgresql-floor.version>42.7.13</postgresql-floor.version>
+        <!-- 2026-12-02: guava, opentelemetry and org.json advisories reported by security.yml. -->
+        <guava-floor.version>33.7.2-jre</guava-floor.version>
+        <orgjson-floor.version>20260719</orgjson-floor.version>
 
         <surefire.version>3.5.4</surefire.version>
         <compiler-plugin.version>3.14.1</compiler-plugin.version>
@@ -189,6 +192,16 @@
                 <groupId>org.postgresql</groupId>
                 <artifactId>postgresql</artifactId>
                 <version>${postgresql-floor.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava</artifactId>
+                <version>${guava-floor.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.json</groupId>
+                <artifactId>json</artifactId>
+                <version>${orgjson-floor.version}</version>
             </dependency>
             <!-- Internal modules -->
             <dependency>
