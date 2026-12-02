@@ -1,2 +1,2 @@
 1 test(s) quarantined (min runs 5, min score 0.20)
-  0.300  io.github.raktimchandra.testharness.suites.ui.VisualRegressionTest#cancel_confirmation_dialog — 3 flips in 10 same-commit transitions; failures: {ASSERTION=2}
+  0.364  io.github.raktimchandra.testharness.suites.ui.VisualRegressionTest#cancel_confirmation_dialog — 4 flips in 11 same-commit transitions; failures: {ASSERTION=3}
