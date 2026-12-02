@@ -1,0 +1,6 @@
+{
+  "page" : "login-error",
+  "browser" : "firefox",
+  "url" : "http://localhost:42197/login",
+  "violations" : [ ]
+}

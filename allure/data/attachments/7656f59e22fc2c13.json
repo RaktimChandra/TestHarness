@@ -1,0 +1,6 @@
+{
+  "page" : "clerk-results",
+  "browser" : "chrome",
+  "url" : "http://localhost:45157/clerk",
+  "violations" : [ ]
+}

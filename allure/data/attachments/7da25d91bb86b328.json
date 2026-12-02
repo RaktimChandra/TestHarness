@@ -1,0 +1,6 @@
+{
+  "page" : "driver-cancel-dialog",
+  "browser" : "chrome",
+  "url" : "http://localhost:39737/driver",
+  "violations" : [ ]
+}

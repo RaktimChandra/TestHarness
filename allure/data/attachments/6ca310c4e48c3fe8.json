@@ -1,0 +1,6 @@
+{
+  "page" : "driver-cancel-dialog",
+  "browser" : "firefox",
+  "url" : "http://localhost:33025/driver",
+  "violations" : [ ]
+}
