@@ -11,5 +11,5 @@ after every pipeline on `main`; never edited by hand.
 | `flaky.txt` | flakiness leaderboard over the recorded runs | people |
 | `quarantine-proposal.txt` | what the quarantine policy would list today | a reviewer, before editing `quarantine.json` |
 
-Window: the newest 120 runs. Now: 5 run(s); last update from run
-[39493076199](https://github.com/RaktimChandra/TestHarness/actions/runs/39493076199) on commit `a367921`.
+Window: the newest 120 runs. Now: 6 run(s); last update from run
+[46861114483](https://github.com/RaktimChandra/TestHarness/actions/runs/46861114483) on commit `a6540eb`.
