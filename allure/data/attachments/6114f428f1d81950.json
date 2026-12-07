@@ -1,0 +1,6 @@
+{
+  "page" : "driver-cancel-dialog",
+  "browser" : "edge",
+  "url" : "http://localhost:35455/driver",
+  "violations" : [ ]
+}

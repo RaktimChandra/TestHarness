@@ -1,0 +1,6 @@
+{
+  "page" : "clerk",
+  "browser" : "firefox",
+  "url" : "http://localhost:36303/clerk",
+  "violations" : [ ]
+}

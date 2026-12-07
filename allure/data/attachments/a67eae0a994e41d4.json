@@ -1,0 +1,6 @@
+{
+  "page" : "clerk",
+  "browser" : "edge",
+  "url" : "http://localhost:45781/clerk",
+  "violations" : [ ]
+}
